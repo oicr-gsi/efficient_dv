@@ -445,8 +445,8 @@ task UGCallVariants{
   >>>
   runtime {
     memory: "~{mem} GB"
-    queue: "gpu.q"
-    gpuCount: "~{num_gpus}"
+    gpuCount: num_gpus
+    gpuPartition: "gpu"
     modules: "~{modules}"
     timeout: "~{timeout}"
   }
